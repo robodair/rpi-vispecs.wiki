@@ -8,8 +8,8 @@ The sensors themselves consist of a RaspberryPi and Pi camera, a SleepyPi, an ST
 
 At the moment there are 4 pages to help you understand vispecs:
 
-1. [Configuration]()
-2. [Installation]()
-3. [Code bits]()
-4. [Sensor bits]()
-5. [Sensor Construction]()
+1. [Configuration](https://github.com/alisdairrobertson/vispecs/wiki/Configuration)
+2. [Installation](https://github.com/alisdairrobertson/vispecs/wiki/Installation)
+3. [Code bits](https://github.com/alisdairrobertson/vispecs/wiki/Code)
+4. [Sensor bits](https://github.com/alisdairrobertson/vispecs/wiki/Sensor)
+5. [Sensor Construction](https://github.com/alisdairrobertson/vispecs/wiki/SensorConstruction)
