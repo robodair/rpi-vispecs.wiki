@@ -1,5 +1,3 @@
-###Installation
-
 To simplify the setup of vispecs I've created a python script to streamline the process. However some work is required first to make sure the raspian installation is ready for it.
 
 #### Getting Raspian/Raspberry Pi Ready
