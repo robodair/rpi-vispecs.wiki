@@ -3,7 +3,9 @@
 To simplify the setup of vispecs I've created a python script to streamline the process. However some work is required first to make sure the raspian installation is ready for it.
 
 #### Getting Raspian/Raspberry Pi Ready
-1. [Download](https://www.raspberrypi.org/downloads/raspbian/) A fresh version of Raspian Lite (This project is using Jessie Lite release 2016-02-09). Write it to your SD. 
+1. [Download](https://www.raspberrypi.org/downloads/raspbian/) A fresh version of Raspian Lite   
+ (This project is using Jessie Lite release 2016-02-09). 
+ Write it to your SD. 
 2. Fire up the pi and do the following:
  1. Update
  2. Expand the filesystem
