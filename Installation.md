@@ -17,13 +17,18 @@ To simplify the setup of vispecs I've created a python script to streamline the 
  10. Disable serial login/kernel messages (To avoid any funny business with the SleepyPi)
  11. Setup your pi on the wifi network of your choice. (Try using wicd-curses)
  12. Set the hostname of your pi to something memorable (This makes SSH'ing in much easier)
+ 13. Install [python-seabreeze ](https://github.com/ap--/python-seabreeze) (And install c-seabreeze. Make sure to copy the libseabreeze.so file to /usr/lib)
+ 14. Follow the instructions at [SpellFoundry](http://spellfoundry.com/sleepy-pi/accessing-real-time-clock-raspberry-pi/) to get the RTC to synchronise properly.
+
 
 #### Installing Vispecs on the Pi
-1. Copy the top-level vispecs folder and all it's contents to a usb
-2. Insert the usb into the pi, and mount it.
+After installing dependencies:
+1. Download and extract the project
+2. Make the file tree directory for the flashdrive location (/mnt/flashdrive)
+2. Place the vispecs.sh file in /etc/profile.d/
 3. Make sure the values in the [`vispecs.cfg`](https://github.com/alisdairrobertson/vispecs/wiki/Configuration/) configuration file are to your liking.
-4. Navigate to the directory containing `install.py` and run it as the user it is being installed as. E.g. `python install.py`
-5. Follow all the prompts to get all the bits and pieces in the right places. Your pi will need to be connected to the internet for this as things need to be downloaded. In addition, for wifi setup to succeed, the wifi interface needs to be plugged in.
+4. Copy vispecs.cfg to the home directory of the user (this is where the module looks for it)
+5. Run python setup.py install to install the vispecs module
 6. Troubleshoot any errors that come up during installation
 7. Shutdown the pi and wait for the SleepyPi to wake it up!
 
