@@ -3,13 +3,7 @@ You can adjust some of how the program runs through the vispecs.cfg file located
 This file is used to determine variables both in installation and when the program is running so I would not really recommend changing it after you've installed vispecs on the pi. It would just make things messy.
 
 ####Sections
-vispecs.cfg is split into three sections for easy editing (and because sections are required by [SafeConfigParser](https://docs.python.org/2/library/configparser.html))
-
-#####System
-1. **wifi-ssid**: This is used when setting up the wifi SSID the pi will connect to
-2. **wifi-key**: This is the key for your wifi network, if your network is open the value should be "open" (no quotations) otherwise the value should be prefixed by "s:". Example: "s:_yourkey_" where _yourkey_ is the key of your wifi network
-3. **system-name**: Value the system name will be set to on installation.
-4. **system-number**: Value to be appended to the system name. Increment this for each system you are using so you don't get confused.
+vispecs.cfg is split into two sections for easy editing (and because sections are required by [SafeConfigParser](https://docs.python.org/2/library/configparser.html))
 
 #####FTP
 1. **ftp-server**: The domain name or IP of the ftp server that images and spectrometer data will be sent to
