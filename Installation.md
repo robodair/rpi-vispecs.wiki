@@ -15,6 +15,8 @@ To simplify the setup of vispecs I've created a python script to streamline the 
  8. Enable ssh login (You'll probably need this to administer the pi when deployed)
  9. Enable I2C
  10. Disable serial login/kernel messages (To avoid any funny business with the SleepyPi)
+ 11. Setup your pi on the wifi network of your choice. (Try using wicd-curses)
+ 12. Set the hostname of your pi to something memorable (This makes SSH'ing in much easier)
 
 #### Installing Vispecs on the Pi
 1. Copy the top-level vispecs folder and all it's contents to a usb
