@@ -23,6 +23,7 @@ To simplify the setup of vispecs I've created a python script to streamline the 
 
 #### Installing Vispecs on the Pi
 After installing dependencies:
+
 1. Download and extract the project
 2. Make the file tree directory for the flashdrive location (/mnt/flashdrive)
 2. Place the vispecs.sh file in /etc/profile.d/
