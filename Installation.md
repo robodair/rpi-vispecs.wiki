@@ -22,6 +22,10 @@ To simplify the setup of vispecs I've created a python script to streamline the 
 
 
 #### Installing Vispecs on the Pi
+
+Dependencies:
+    sudo apt-get install python-pip python-h5py
+
 After installing dependencies:
 
 1. Download and extract the project
