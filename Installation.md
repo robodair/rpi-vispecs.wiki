@@ -33,6 +33,12 @@ Then follow [installation instructions](https://github.com/ap--/python-seabreeze
 
 Follow the instructions at [SpellFoundry](http://spellfoundry.com/sleepy-pi/accessing-real-time-clock-raspberry-pi/) to get the RTC to synchronise properly.
 
+For connecting your wifi there's a nice little program called wicd-curses
+
+    sudo apt-get update
+    sudo apt-get install wicd-curses
+    sudo wicd-curses
+
 
 #### Installing Vispecs on the Pi
 
