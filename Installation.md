@@ -25,6 +25,10 @@ Install [python-seabreeze ](https://github.com/ap--/python-seabreeze) (And insta
 The release I'm using can be obtained by:
 
     https://github.com/ap--/python-seabreeze/archive/python-seabreeze-v0.5.3.tar.gz
+    tar -xf python-seabreeze-v0.5.3.tar.gz 
+    cd python-seabreeze-python-seabreeze-v0.5.3/
+
+Then follow [installation instructions](https://github.com/ap--/python-seabreeze/blob/master/docs/LINUX_INSTALL.md)
 
 
 Follow the instructions at [SpellFoundry](http://spellfoundry.com/sleepy-pi/accessing-real-time-clock-raspberry-pi/) to get the RTC to synchronise properly.
