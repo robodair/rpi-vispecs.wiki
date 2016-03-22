@@ -20,8 +20,14 @@ To simplify the setup of vispecs I've created a python script to streamline the 
 
 ##### Install the other projects!
 
- 13. Install [python-seabreeze ](https://github.com/ap--/python-seabreeze) (And install c-seabreeze. Make sure to copy the libseabreeze.so file to /usr/lib)
- 14. Follow the instructions at [SpellFoundry](http://spellfoundry.com/sleepy-pi/accessing-real-time-clock-raspberry-pi/) to get the RTC to synchronise properly.
+Install [python-seabreeze ](https://github.com/ap--/python-seabreeze) (And install c-seabreeze. Make sure to copy the libseabreeze.so file to /usr/lib)
+
+The release I'm using can be obtained by:
+
+    https://github.com/ap--/python-seabreeze/archive/python-seabreeze-v0.5.3.tar.gz
+
+
+Follow the instructions at [SpellFoundry](http://spellfoundry.com/sleepy-pi/accessing-real-time-clock-raspberry-pi/) to get the RTC to synchronise properly.
 
 
 #### Installing Vispecs on the Pi
