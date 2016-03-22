@@ -33,29 +33,33 @@ Dependencies:
 
 After installing dependencies:
 
-1. Download and extract the project to the home directory, move to the folder
- 
+Download and extract the project to the home directory, move to the folder
+
     cd ~/rpi-vispecs
 
-2. Make the file tree directory for the flashdrive location (/mnt/flashdrive)
+Make the file tree directory for the flashdrive location (/mnt/flashdrive)
 
-    sudo mkdir /mnt/flashdrive
+     sudo mkdir /mnt/flashdrive
 
-2. Place the vispecs.sh file in /etc/profile.d/
+Place the vispecs.sh file in /etc/profile.d/
 
     sudo cp vispecs.sh /etc/profile.d/
 
-3. Make sure the values in the [`vispecs.cfg`](https://github.com/alisdairrobertson/vispecs/wiki/Configuration/) configuration file are to your liking.
-4. Copy vispecs.cfg to the home directory of the user (this is where the module looks for it)
+Make sure the values in the [`vispecs.cfg`](https://github.com/alisdairrobertson/vispecs/wiki/Configuration/) configuration file are to your liking.
+
+
+Copy vispecs.cfg to the home directory of the user (this is where the module looks for it)
 
     cp vispecs.cfg ~
 
-5. Run python setup.py install to install the vispecs module
+Run python setup.py install to install the vispecs module
 
     python setup.py install
 
-6. Troubleshoot any errors that come up during installation
-7. Shutdown the pi and wait for the SleepyPi to wake it up!
+Troubleshoot any errors that come up during installation
+
+
+Shutdown the pi and wait for the SleepyPi to wake it up!
 
 
 #### Writing the Arduino code to the SleepyPi
