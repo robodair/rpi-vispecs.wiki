@@ -45,6 +45,7 @@ For connecting your wifi there's a nice little program called wicd-curses
 Dependencies:
 
     sudo apt-get install python-pip python-h5py
+    pip install --upgrade pip
     sudo pip install picamera
 
 After installing dependencies:
