@@ -22,6 +22,8 @@ To simplify the setup of vispecs I've created a python script to streamline the 
 
 Install [python-seabreeze ](https://github.com/ap--/python-seabreeze) (And install c-seabreeze. Make sure to copy the libseabreeze.so file to /usr/lib if python can't see it where it is in /usr/local/lib)
 
+    sudo cd /usr/local/lib/libseabreeze.so /usr/lib/
+
 The release I'm using can be obtained by:
 
     https://github.com/ap--/python-seabreeze/archive/python-seabreeze-v0.5.3.tar.gz
