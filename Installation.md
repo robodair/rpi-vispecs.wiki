@@ -30,6 +30,9 @@ The release I'm using can be obtained by:
 
 Then follow [installation instructions](https://github.com/ap--/python-seabreeze/blob/master/docs/LINUX_INSTALL.md)
 
+I also found running the following avoided not finding pyconfig.h when installing python-seabreeze
+
+    sudo apt-get install python-dev
 
 Follow the instructions at [SpellFoundry](http://spellfoundry.com/sleepy-pi/accessing-real-time-clock-raspberry-pi/) to get the RTC to synchronise properly.
 
