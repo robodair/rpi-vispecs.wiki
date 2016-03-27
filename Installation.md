@@ -38,11 +38,7 @@ I also found running the following avoided not finding pyconfig.h when installin
 
 Follow the instructions at [SpellFoundry](http://spellfoundry.com/sleepy-pi/accessing-real-time-clock-raspberry-pi/) to get the RTC set up. Don't bother running the sync commands at startup, VISPECS code will do that.
 
-For connecting your wifi there's a nice little program called wicd-curses
-
-    sudo apt-get update
-    sudo apt-get install wicd-curses
-    sudo wicd-curses
+For connecting your wifi there's a nice [guide on the raspberrypi site](https://www.raspberrypi.org/forums/viewtopic.php?f=28&t=44044).
 
 
 #### Installing Vispecs on the Pi
