@@ -1,4 +1,4 @@
-You can adjust some of how the program runs through the vispecs.cfg file located in vispecs/vispecs/
+You can adjust some of how the program runs through the vispecs.cfg file that needs to be copied to the home directory on installation.
 
 This file is used to determine variables both in installation and when the program is running so I would not really recommend changing it after you've installed vispecs on the pi. It would just make things messy.
 
