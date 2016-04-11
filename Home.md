@@ -10,6 +10,5 @@ At the moment there are 4 pages to help you understand vispecs:
 
 1. [Configuration](https://github.com/alisdairrobertson/vispecs/wiki/Configuration)
 2. [Installation](https://github.com/alisdairrobertson/vispecs/wiki/Installation)
-3. [Code bits](https://github.com/alisdairrobertson/vispecs/wiki/Code)
-4. [Sensor bits](https://github.com/alisdairrobertson/vispecs/wiki/Sensor)
-5. [Sensor construction](https://github.com/alisdairrobertson/vispecs/wiki/SensorConstruction)
+3. [Code](https://github.com/alisdairrobertson/vispecs/wiki/Code)
+4. [Sensor](https://github.com/alisdairrobertson/vispecs/wiki/Sensor)
