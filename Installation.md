@@ -83,6 +83,9 @@ Shutdown the pi and wait for the SleepyPi to wake it up!
 #### Writing the Arduino code to the SleepyPi
 The SleepyPi is written like any ordinary Arduino from the Arduino IDE on a computer if you purchase their serial cable. However pulsing the reset pin low didn't seem to work 100% of the time from my macbook and I found the easiest sure-fire way to get code to load correctly to be to unplug and replug the cable into my laptop, an then immediately hit the load button.
 
+Please note, as of 12/4/16 there are two arduino code versions in the repository. This is because the first (wakeUTCHOUR) exhibits a bug where the pi is only woken up once and then never again.
+The workaround is the second piece of code, where the pi is periodically woken every day. This requires that the arduino be flashed with this code, or the reset button pressed, at the desired sample time, which will then wake the pi 24 hours later.
+
 You can either add the boards.txt entry for the SleepyPi available at SpellFoundry's site, or select the Arduino Fio board as a target if you're lazy.
 
 #### Uninstallation
