@@ -18,3 +18,10 @@ Configuration file that is used to set options like the ftp server address.
 
 #####vispecs.sh
 Shell script that sits in init.d and triggers the shutdowncheck and vispecs scripts on startup.
+
+#####SleepyPiWakeup
+Code for the SleepyPi Arduino board. This sets an alarm to wakeup & turn on power for the RPi, working out when to do so using the attached RTC. Initially it sets an alarm for UTC 2AM (Australian/NSW Solar noon) based on time read from the RTC, and from then on every wakeup just schedules an alarm 24 hours in the future.
+
+
+In addition, the purple button on the SleepyPi can be used to power up the RPi manually, and this will prevent the 5 minute power timeout from being enforced by the SleepyPi (Useful for maintenance). 
+Using this (or the yellow reset button) will also trigger the 2AM alarm to be recalculated, so some time drift errors can be solved this way.
