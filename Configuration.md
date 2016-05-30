@@ -12,9 +12,4 @@ vispecs.cfg is split into two sections for easy editing (and because sections ar
 4. **ftp-directory**: The directory on the server in which to put files
 
 #####Storage
-2. **image-local**: The name of the directory within the user's home directory to store images in (if images need to be stored locally)
-3. **spectrum-local**: The name of the directory within the user's home directory to store spectrum readings in (if readings need to be stored locally)
-4. **external**: The name of the directory within the user's home directory that the USB will be automatically mounted to.
-5. **image-external**: Name of directory on the USB to store images in
-6. **spectrum-external**: Name of directory on the USB to store spectrums in
-7. **sent-dir**: Name of sub-directory to store sent images and spectrums in wherever they may be
+1. **external**: The name of the directory within the user's home directory that the USB will be automatically mounted to.
