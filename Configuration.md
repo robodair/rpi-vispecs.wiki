@@ -12,4 +12,4 @@ vispecs.cfg is split into two sections for easy editing (and because sections ar
 4. **ftp-directory**: The directory on the server in which to put files
 
 #####Storage
-1. **external**: The name of the directory within the user's home directory that the USB will be automatically mounted to.
+1. **external**: The name of the directory that the USB will be automatically mounted to.
