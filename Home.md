@@ -12,3 +12,4 @@ At the moment there are 4 pages to help you understand vispecs:
 2. [Installation](https://github.com/alisdairrobertson/vispecs/wiki/Installation)
 3. [Code](https://github.com/alisdairrobertson/vispecs/wiki/Code)
 4. [Sensor](https://github.com/alisdairrobertson/vispecs/wiki/Sensor)
+5. [Maintenance](https://github.com/alisdairrobertson/rpi-vispecs/wiki/Maintenance)
