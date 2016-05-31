@@ -6,7 +6,7 @@ Vispecs is software to run deployable sensors that sample wavelength intensities
 
 The sensors themselves consist of a RaspberryPi and Pi camera, a SleepyPi, an STS-VIS USB spectrometer, a USB flashdrive and USB WiFi dongle
 
-At the moment there are 4 pages to help you understand vispecs:
+At the moment there are 5 pages to help you understand vispecs:
 
 1. [Configuration](https://github.com/alisdairrobertson/vispecs/wiki/Configuration)
 2. [Installation](https://github.com/alisdairrobertson/vispecs/wiki/Installation)
