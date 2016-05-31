@@ -7,9 +7,9 @@ vispecs.cfg is split into two sections for easy editing (and because sections ar
 
 #####FTP
 1. **ftp-server**: The domain name or IP of the ftp server that images and spectrometer data will be sent to
-2. **ftp-username**: The username to be used to log in
-3. **ftp-password**: The password to be used to log in
-4. **ftp-directory**: The directory on the server in which to put files
+2. **ftp-username**: The username to be used to log in (currently only anonymous login is used, this does nothing)
+3. **ftp-password**: The password to be used to log in (currently only anonymous login is used, this does nothing)
+4. **ftp-directory**: The directory on the server in which to put files (cd to this directory is done after connecting)
 
 #####Storage
 1. **external**: The name of the directory that the USB will be automatically mounted to.
