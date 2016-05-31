@@ -16,7 +16,8 @@ To simplify the setup of vispecs I've created a python script to streamline the 
  9. Enable I2C
  10. Disable serial login/kernel messages (To avoid any funny business with the SleepyPi)
  11. Setup your pi on the wifi network of your choice. (Try using wicd-curses)
- 12. Set the hostname of your pi to something memorable (This makes SSH'ing in much easier)
+ 12. Make sure wifi will start at boot without Ethernet [See here](http://raspberrypi.stackexchange.com/questions/13558/how-to-get-wi-fi-to-connect-on-boot)
+ 13. Set the hostname of your pi to something memorable (This makes SSH'ing in much easier)
 
 ##### Install the other projects!
 
